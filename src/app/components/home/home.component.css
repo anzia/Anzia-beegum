@@ -1,0 +1,24 @@
+.home-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 100vh;
+  padding: 100px 60px;
+}
+
+.home-text {
+  width: 60%;
+}
+
+.home-image {
+  width: 35%;
+  text-align: center;
+}
+
+.home-image img {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}

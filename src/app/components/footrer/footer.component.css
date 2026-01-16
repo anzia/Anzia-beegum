@@ -1,0 +1,40 @@
+/* ================= FOOTER ================= */
+.footer {
+  background-color: #0f3d2e; /* dark green */
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between; /* left & right */
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* LEFT */
+.footer-left p {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* RIGHT */
+.footer-right {
+  display: flex;
+  gap: 15px;
+  
+}
+
+.footer-right i {
+  color: white;
+}
+
+.footer-right a img:hover {
+  transform: scale(1.1);
+}
+
+/* ================= MOBILE RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

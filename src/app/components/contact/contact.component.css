@@ -1,0 +1,41 @@
+.contact-section {
+  background-color: #f5f0e1; /* beige */
+  font-family: serif;
+   padding: 20px 15px 30px;
+    min-height: auto;
+}
+
+.contact-header {
+  font-size: 2rem;
+  color: #2e7d32; /* green */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.contact-info {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  text-align: center;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-family: serif;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: none;
+}
+
+.contact-form button {
+  padding: 10px 20px;
+  background-color: #2e7d32; /* green */
+}

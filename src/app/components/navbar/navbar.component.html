@@ -1,0 +1,46 @@
+<nav class="navbar">
+  <div class="nav-container">
+    <!-- Left: Brand -->
+    <div class="brand">
+      Anzia Beegum
+    </div>
+
+    <!-- Right: Desktop Menu -->
+    <ul class="nav-links">
+      <li><a href="/">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+
+      <li>
+        <a class="resume-btn" href="assets/Resume.pdf" target="_blank">
+          Resume
+        </a>
+      </li>
+    </ul>
+
+    <!-- Mobile Menu Button -->
+    <div class="menu-toggle" (click)="toggleMenu()">
+      ☰
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <ul class="mobile-menu" [class.open]="menuOpen">
+    <li><a href="#home" (click)="closeMenu()">Home</a></li>
+    <li><a href="#about" (click)="closeMenu()">About</a></li>
+    <li><a href="#skills" (click)="closeMenu()">Skills</a></li>
+    <li><a href="#projects" (click)="closeMenu()">Projects</a></li>
+    <li><a href="#experience" (click)="closeMenu()">Experience</a></li>
+    <li><a href="#education" (click)="closeMenu()">Education</a></li>
+    <li><a href="#contact" (click)="closeMenu()">Contact</a></li>
+    <li>
+      <a class="resume-btn" href="assets/resume.pdf" download>
+        Resume
+      </a>
+    </li>
+  </ul>
+</nav>

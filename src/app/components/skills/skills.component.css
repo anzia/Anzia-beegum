@@ -1,0 +1,42 @@
+/* ================= SKILLS SECTION ================= */
+.skills-section {
+  background-color: #f5f0e1;
+  padding: 40px 20px 20px; 
+   min-height: auto;/* reduced bottom padding */
+  box-sizing: border-box;
+}
+
+.skills-header {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  color: #0f3d2e;
+  text-align: center;
+  margin-bottom: 25px; /* reduced from 40px */
+}
+
+/* GRID LAYOUT */
+.skills-grid {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 40px; /* slightly reduced gap */
+}
+
+.skills-category h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  margin-bottom: 5px; /* reduced from 8px */
+  color: #333;
+}
+
+.skills-category ul {
+  margin-left: 20px;
+  color: #444;
+}
+
+.skills-category ul li {
+  margin-bottom: 4px; /* reduced from 6px */
+  line-height: 1.5;   /* slightly tighter */
+  list-style-type: disc;
+}

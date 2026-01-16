@@ -1,0 +1,52 @@
+<section id="contact" class="contact-section">
+  <h2 data-aos="fade-up"
+     data-aos-delay="200" class="contact-header">Contact Me</h2>
+
+  <div data-aos="fade-up"
+     data-aos-delay="300"  class="contact-info">
+    <p><strong>Email:</strong> anzisulthana9293@gmail.com</p>
+    <p>Feel free to reach out for collaborations, freelance work, or just to say hi!</p>
+  </div>
+
+  <!-- Contact Form -->
+  <form data-aos="fade-up"
+     data-aos-delay="400"  class="contact-form"
+      #contactForm="ngForm"
+      (ngSubmit)="sendEmail(contactForm)">
+
+  <input
+    type="text"
+    name="name"
+    placeholder="Name"
+    ngModel
+    required
+  />
+
+  <input
+    type="email"
+    name="email"
+    placeholder="Email"
+    ngModel
+    required
+  />
+
+  <input
+    type="text"
+    name="subject"
+    placeholder="Subject"
+    ngModel
+    required
+  />
+
+  <textarea
+    name="message"
+    rows="5"
+    placeholder="Message"
+    ngModel
+    required
+  ></textarea>
+
+  <button type="submit">Submit</button>
+</form>
+
+</section>
