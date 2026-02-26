@@ -1,52 +1,101 @@
 <section id="contact" class="contact-section">
-  <h2 data-aos="fade-up"
-     data-aos-delay="200" class="contact-header">Contact Me</h2>
 
-  <div data-aos="fade-up"
-     data-aos-delay="300"  class="contact-info">
+  <h2 data-aos="fade-up" data-aos-delay="200" class="contact-header">
+    Contact Me
+  </h2>
+
+  <div data-aos="fade-up" data-aos-delay="300" class="contact-info">
     <p><strong>Email:</strong> anzisulthana9293@gmail.com</p>
     <p>Feel free to reach out for collaborations, freelance work, or just to say hi!</p>
   </div>
 
   <!-- Contact Form -->
-  <form data-aos="fade-up"
-     data-aos-delay="400"  class="contact-form"
-      #contactForm="ngForm"
-      (ngSubmit)="sendEmail(contactForm)">
+  <form
+    data-aos="fade-up"
+    data-aos-delay="400"
+    class="contact-form"
+    #contactForm="ngForm"
+    (ngSubmit)="sendEmail(contactForm)"
+  >
 
-  <input
-    type="text"
-    name="name"
-    placeholder="Name"
-    ngModel
-    required
-  />
+    <!-- NAME -->
+    <input
+      type="text"
+      name="name"
+      placeholder="Name"
+      ngModel
+      #name="ngModel"
+      required
+      maxlength="25"
+      pattern="^[A-Za-z . ]+$"
+    />
 
-  <input
-    type="email"
-    name="email"
-    placeholder="Email"
-    ngModel
-    required
-  />
+    <small *ngIf="name.errors?.['required'] && name.touched">
+      Name is required
+    </small>
 
-  <input
-    type="text"
-    name="subject"
-    placeholder="Subject"
-    ngModel
-    required
-  />
+    <small *ngIf="name.errors?.['maxlength'] && name.touched">
+      Name cannot exceed 25 characters
+    </small>
 
-  <textarea
-    name="message"
-    rows="5"
-    placeholder="Message"
-    ngModel
-    required
-  ></textarea>
+    <small *ngIf="name.errors?.['pattern'] && name.touched">
+      Name cannot contain numbers
+    </small>
 
-  <button type="submit">Submit</button>
-</form>
+
+    <!-- EMAIL (ONLY GMAIL) -->
+    <input
+      type="email"
+      name="email"
+      placeholder="Email"
+      ngModel
+      #email="ngModel"
+      required
+      pattern="^[a-zA-Z0-9._%+-]+@gmail\.com$"
+    />
+
+    <small *ngIf="email.errors?.['required'] && email.touched">
+      Email is required
+    </small>
+
+    <small *ngIf="email.errors?.['pattern'] && email.touched">
+      Only @gmail.com addresses are allowed
+    </small>
+
+
+    <!-- SUBJECT -->
+    <input
+      type="text"
+      name="subject"
+      placeholder="Subject"
+      ngModel
+      #subject="ngModel"
+      required
+    />
+
+    <small *ngIf="subject.invalid && subject.touched">
+      Subject is required
+    </small>
+
+
+    <!-- MESSAGE -->
+    <textarea
+      name="message"
+      rows="5"
+      placeholder="Message"
+      ngModel
+      #message="ngModel"
+      required
+    ></textarea>
+
+    <small *ngIf="message.invalid && message.touched">
+      Message is required
+    </small>
+
+    <button type="submit" [disabled]="contactForm.invalid">
+      Submit
+    </button>
+
+  </form>
 
 </section>

@@ -2,13 +2,13 @@
   <div class="nav-container">
     <!-- Left: Brand -->
     <div class="brand">
-      Anzia Beegum
-    </div>
+      
+      <a href="/">Anzia Beegum</a>    </div>
 
     <!-- Right: Desktop Menu -->
     <ul class="nav-links">
-      <li><a href="/">Home</a></li>
-      <li><a href="#about">About</a></li>
+      <!-- <li><a href="/">Home</a></li>
+      <li><a href="#about">About</a></li> -->
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -30,17 +30,20 @@
 
   <!-- Mobile Menu -->
   <ul class="mobile-menu" [class.open]="menuOpen">
-    <li><a href="#home" (click)="closeMenu()">Home</a></li>
-    <li><a href="#about" (click)="closeMenu()">About</a></li>
+    <!-- <li><a href="#home" (click)="closeMenu()">Home</a></li>
+    <li><a href="#about" (click)="closeMenu()">About</a></li> -->
     <li><a href="#skills" (click)="closeMenu()">Skills</a></li>
     <li><a href="#projects" (click)="closeMenu()">Projects</a></li>
     <li><a href="#experience" (click)="closeMenu()">Experience</a></li>
     <li><a href="#education" (click)="closeMenu()">Education</a></li>
     <li><a href="#contact" (click)="closeMenu()">Contact</a></li>
     <li>
-      <a class="resume-btn" href="assets/resume.pdf" download>
+      <a class="resume-btn" (click)="downloadResume()">
+  Resume
+</a>
+      <!-- <a class="resume-btn" href="assets/resume.pdf" download>
         Resume
-      </a>
+      </a> -->
     </li>
   </ul>
 </nav>

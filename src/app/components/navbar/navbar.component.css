@@ -2,7 +2,19 @@
 * {
   font-family: 'Playfair Display', serif;
 }
+/* Fix fixed navbar overlapping section titles */
 
+body {
+  padding-top: 70px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+section {
+  scroll-margin-top: 90px;
+}
 .navbar {
   position: fixed;
   top: 0;

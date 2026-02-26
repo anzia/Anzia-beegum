@@ -39,3 +39,14 @@
   padding: 10px 20px;
   background-color: #2e7d32; /* green */
 }
+small {
+  color: red;
+  display: block;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+input.ng-invalid.ng-touched,
+textarea.ng-invalid.ng-touched {
+  border: 1px solid red;
+}
